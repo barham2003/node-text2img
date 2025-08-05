@@ -1,0 +1,20 @@
+{
+  "name": "text2img",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "canvas": "^3.1.2",
+    "ultimate-text-to-image": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0"
+  }
+}
